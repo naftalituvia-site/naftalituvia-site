@@ -1,0 +1,56 @@
+/* Restyle: deep navy, white bold type, teal accents, pill buttons */
+@font-face{font-family:"Rubik";font-weight:400;font-display:swap;src:url(/fonts/rubik-400.ttf) format("truetype")}
+@font-face{font-family:"Rubik";font-weight:600;font-display:swap;src:url(/fonts/rubik-600.ttf) format("truetype")}
+@font-face{font-family:"Rubik";font-weight:800;font-display:swap;src:url(/fonts/rubik-800.ttf) format("truetype")}
+:root{--nv:#14274f;--nv2:#1b3465;--card:#1a3160;--line:#33497a;--teal:#4aa69b;--teal2:#79d6c8;--sun:#f7c85a;--ink:#fff;--ink2:#d3dcef}
+html,body{background:#0f1f40!important}
+.lp,.lp *{font-family:"Rubik","Noto Sans Hebrew",Arial,sans-serif!important}
+.lp{--ds-page:var(--nv);--ds-ink:#fff;--ds-ink-2:var(--ink2);--ds-teal:var(--teal);--ds-hairline:var(--line);background:var(--nv)!important;color:#fff}
+.lp .file-card{background:linear-gradient(180deg,#14274f 0%,#182f5c 55%,#14274f 100%)!important}
+.topname{font-weight:800;color:#fff;font-size:20px}
+.topname .sn{color:var(--teal2)!important}
+.topphone,.topbar a,.lp .topbar a{color:#fff!important;font-weight:600}
+.topbar{border-bottom-color:var(--line)}
+.eyebrow{color:var(--ink2)!important;letter-spacing:.04em;font-weight:600}
+.hero h1{color:#fff!important;font-weight:800;line-height:1.22;font-size:clamp(34px,6.2vw,52px)}
+.lead,.sub{color:var(--ink2)!important;font-size:18px;line-height:1.75}
+.block h2{color:#fff!important;font-weight:800}
+.block h3,.lp .block h3{color:var(--teal2)!important}
+.lp .block p,.about p,.accessibility p,.a11y-date,.a11y-list li,.why li,.contact-grid span,.lp .note,.lp .file-closing{color:var(--ink2)!important}
+.about p:first-of-type{color:#fff!important}
+.accessibility h3{color:var(--teal2)!important}
+.chips li{color:#fff;background:var(--card);border-color:var(--line)}
+.num{background:var(--teal);color:#fff}
+.why li{border-top-color:var(--teal)}
+.contact-grid a,.a11y-contact a,.footer-a11y a,.lp .crumbs a,.lp .topback{color:var(--teal2)!important}
+.lp .file-button{background:var(--teal)!important;color:#fff!important;border:2px solid var(--teal)!important;border-radius:999px!important;font-weight:800;min-height:52px;padding:0 26px;font-size:17px;box-shadow:0 6px 18px #05102a55}
+.lp .file-button.is-secondary,.lp .file-button[data-variant="secondary"]{background:transparent!important;color:#fff!important;border:2px solid #e8eefb!important;box-shadow:none}
+.lp .file-button:hover{filter:brightness(1.08)}
+.lp .actions{gap:12px}
+.lp details.faq{background:var(--card);border-color:var(--line)}
+.lp details.faq summary{color:#fff}
+.lp .block{border-top-color:var(--line)}
+.buy-tile,.pcard,.plogos li{border-color:var(--line)}
+.buy-tile{background:var(--card)!important}
+.buy-tile *{color:#fff}
+.buy-tile .buy-ic{color:var(--teal2)}
+.menu-btn{border-color:var(--line);background:var(--card);color:#fff}
+.menu-btn span{background:#fff}
+.site-menu{background:var(--card);border-color:var(--line);box-shadow:0 14px 36px #02081caa}
+.site-menu a{color:#fff;font-weight:600}
+.site-menu li+li{border-top-color:var(--line)}
+.skip{background:var(--teal)!important;color:#fff!important}
+/* hero illustration */
+.hero-art{margin:0;display:block}
+.hero-art svg{width:100%;height:auto;display:block;max-height:380px}
+.hero{align-items:center}
+@media(max-width:760px){.lp .hero .actions .file-button{width:100%;justify-content:center}.hero h1{font-size:36px}}
+/* floating whatsapp */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:45;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px #020a1f88;text-decoration:none}
+.wa-float:hover{filter:brightness(1.08)}
+.wa-float:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wa-float svg{width:34px;height:34px;fill:#fff}
+.topphone,.topphone bdi{white-space:nowrap}
+@media(max-width:760px){.lp .hero .actions .file-button:nth-child(n+3){width:auto;flex:1 1 auto;min-height:46px;font-size:15px;padding:0 14px}.topphone{font-size:14px}.topname{font-size:18px}}
+.logo{background:var(--card)!important;border:1px solid var(--line)!important;box-shadow:0 14px 36px #02081c88}
+.lp h1,.lp .hero h1,.lp h2{font-weight:800!important}.lp h3{font-weight:700!important}
